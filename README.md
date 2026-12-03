@@ -1,5 +1,7 @@
 # Kerno 反馈
 
+> 数据格式（仓库长什么样、笔记和题单怎么写、两个 prompt）：见 [FORMAT.md](FORMAT.md)。
+
 这里只收 Kerno（Chrome 扩展）的反馈，没有代码。
 
 - 在扩展里：右键工具栏上的 Kerno 图标 →「反馈…」，写完会跳到这里的新建 issue 页，内容已经填好，点 Submit 就发出去了。
